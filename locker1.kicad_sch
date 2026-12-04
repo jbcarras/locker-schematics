@@ -16,7 +16,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 6.604 1.27 0)
+				(at 8.382 3.302 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6685,7 +6685,7 @@
 	)
 	(image
 		(at 228.7202 132.08)
-		(scale 0.186716)
+		(scale 0.0518826)
 		(uuid "7fa9d683-4185-4cf2-9f89-04d95f6af6b5")
 		(data "/9j/4AAQSkZJRgABAQAASABIAAD/4QBYRXhpZgAATU0AKgAAAAgAAgESAAMAAAABAAEAAIdpAAQA"
 			"AAABAAAAJgAAAAAAA6ABAAMAAAAB//8AAKACAAQAAAABAAADdqADAAQAAAABAAADdgAAAAD/7QA4"
@@ -11351,10 +11351,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4797458f-b726-4347-835a-e1193e88b1ed")
-		(property "Reference" "L12-S"
-			(at 158.75 123.1899 0)
+		(property "Reference" "A1"
+			(at 158.242 121.666 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11364,8 +11363,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 149.86 124.46 0)
+		(property "Value" "L12-S"
+			(at 161.036 123.952 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11416,7 +11415,7 @@
 		(instances
 			(project "locker1"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "L12-S")
+					(reference "A1")
 					(unit 1)
 				)
 			)
@@ -12012,10 +12011,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "906f0166-87f9-4f79-9efb-05c01020cf7d")
-		(property "Reference" "RFID1"
-			(at 144.78 87.6299 0)
+		(property "Reference" "U4"
+			(at 144.018 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12025,8 +12023,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 129.54 91.44 0)
+		(property "Value" "#28440"
+			(at 147.574 88.392 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12083,7 +12081,7 @@
 		(instances
 			(project "locker1"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "RFID1")
+					(reference "U4")
 					(unit 1)
 				)
 			)
